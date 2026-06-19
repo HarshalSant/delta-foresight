@@ -1,0 +1,33 @@
+delta_foresight:
+  # Default forecast frequency (D=daily, H=hourly, W=weekly, M=monthly)
+  default_freq: D
+
+  # Default confidence level for prediction intervals
+  default_confidence: 0.90
+
+  # Minimum number of historical observations required to fit
+  min_history: 30
+
+  # Calibration set fraction (for conformal prediction)
+  calibration_fraction: 0.20
+
+  # Ensemble model weights (AutoARIMA, AutoETS, AutoTheta)
+  ensemble_weights: [0.34, 0.33, 0.33]
+
+  # Maximum forecast horizon (days)
+  max_horizon_days: 365
+
+  # Output Delta table namespace
+  output_namespace: delta_foresight
+
+  # MLflow experiment name for forecast tracking
+  mlflow_experiment: /delta-foresight/forecasts
+
+  # API server settings
+  api:
+    host: 0.0.0.0
+    port: 8080
+    reload: false
+
+  # Logging
+  log_level: INFO
